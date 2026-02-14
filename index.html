@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para el amor de mi vida ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay">
+    <h1>Feliz Dia mi Amor</h1>
+    <p>Ingresa nuestra fecha especial</p>
+
+    <input type="text" id="password" placeholder="DD/MM/AAAA">
+    <button onclick="verificar()">Entrar</button>
+
+    <br><br>
+
+    <!-- BOTÓN DE MÚSICA -->
+    <button onclick="iniciarMusica()" id="btnMusica">
+        Reproducir nuestras canciones
+    </button>
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="cerrar()">&times;</span>
+        <h2>Para ti mi amor</h2>
+        <p id="poema">
+        Decir que te encontré sin buscarte es un error,
+no porque te estuviera buscando, sino porque no sabía que te necesitaba hasta que llegaste a mi vida.
+
+Pensaba que andar incompleto era normal, hasta que apareciste; te convertiste en la cosa más fantástica que hacer después de no hacer nada.
+Los días más pesados los conviertes en los más felices solo con tenerte a mi lado.
+
+Quizás no te buscaba, pero el encontrarte ha sido la suerte más grande del mundo.
+Te convertiste en esa bocanada de aire cuando más me ahogaba, y quizás eso sea lo que te haga especial: el hecho de que ni siquiera sabes que eres mi otra parte.
+
+Eres esa medicina que no necesita excusa para curarme, ya que ni siquiera caes en cuenta de lo mucho que te necesito.
+        </p>
+    </div>
+</div>
+
+<!-- Audio -->
+<audio id="musica"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
